@@ -1,0 +1,76 @@
+/* ============================================================
+   silvilu · design tokens
+   Custom properties generadas desde replica/design/tokens.json
+   Úsalas siempre por rol (var(--color-text)), nunca con hex crudo.
+   ============================================================ */
+
+:root {
+  /* color · roles */
+  --color-bg: #f7f3ec;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0eae0;
+  --color-border: #e6ddcf;
+  --color-border-input: #94897a;
+  --color-text: #2a2620;
+  --color-text-muted: #6c6459;
+  --color-accent: #9c4632;
+  --color-accent-soft: #f3e1da;
+  --color-on-accent: #ffffff;
+  --color-danger: #b23a2e;
+  --color-success: #35714b;
+
+  /* font · familias (sustituibles por las de marca sin tocar roles) */
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* type · escala */
+  --text-xs: 12px;
+  --text-xs-line: 16px;
+  --text-sm: 14px;
+  --text-sm-line: 20px;
+  --text-base: 16px;
+  --text-base-line: 26px;
+  --text-lg: 20px;
+  --text-lg-line: 28px;
+  --text-xl: 28px;
+  --text-xl-line: 34px;
+  --text-display: 40px;
+  --text-display-line: 46px;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+
+  /* space · escala base 4/8 */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* shadow */
+  --shadow-card: 0 1px 2px rgba(60, 45, 30, 0.05), 0 6px 20px rgba(60, 45, 30, 0.07);
+  --shadow-pop: 0 12px 32px rgba(60, 45, 30, 0.16);
+
+  /* motion */
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --motion-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* layout */
+  --layout-max: 1120px;
+  --layout-gutter: 24px;
+  --breakpoint-mobile: 640px;
+  --breakpoint-tablet: 921px;
+  --header-height: 72px;
+}

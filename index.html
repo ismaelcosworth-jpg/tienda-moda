@@ -3,266 +3,357 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>silual</title>
-  <style>
-    :root {
-      --bg: #f4f2ee;
-      --surface: #ffffff;
-      --ink: #161616;
-      --muted: #666666;
-      --accent: #b8860b;
-      --border: #e6e2da;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-    }
-    .topbar {
-      background: var(--ink);
-      color: #fff;
-      text-align: center;
-      font-size: 0.85rem;
-      padding: 0.45rem 1rem;
-      letter-spacing: 0.04em;
-    }
-    header {
-      background: linear-gradient(135deg, #1b1b1f 0%, #2e2a24 100%);
-      color: #fff;
-      padding: 3.5rem 1.25rem;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(2rem, 5vw, 3rem);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    header p {
-      margin: 0 auto 1.5rem;
-      max-width: 540px;
-      color: #ddd;
-      line-height: 1.5;
-    }
-    .hero-btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #111;
-      font-weight: 700;
-      text-decoration: none;
-      padding: 0.8rem 1.6rem;
-      border-radius: 999px;
-    }
-    main {
-      max-width: 1120px;
-      margin: 2.5rem auto;
-      padding: 0 1rem 3rem;
-    }
-    .catalog-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-    }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      padding: 0.5rem 1rem;
-      border-radius: 999px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-    .filter-btn.active {
-      background: var(--ink);
-      color: #fff;
-      border-color: var(--ink);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1.5rem;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
-    }
-    .img-wrap {
-      position: relative;
-      height: 240px;
-      background: #eae6df;
-    }
-    .img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .badge {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: var(--ink);
-      color: #fff;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 0.3rem 0.65rem;
-      border-radius: 999px;
-      text-transform: uppercase;
-    }
-    .card-body {
-      padding: 1.15rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-      flex: 1;
-    }
-    .category {
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      font-weight: 700;
-    }
-    .card-body h3 {
-      margin: 0;
-      font-size: 1.15rem;
-    }
-    .desc {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.92rem;
-      line-height: 1.4;
-    }
-    .price {
-      margin-top: 0.35rem;
-      font-size: 1.25rem;
-      font-weight: 800;
-    }
-    .btn {
-      margin-top: auto;
-      padding-top: 0.75rem;
-    }
-    .btn a {
-      display: block;
-      text-align: center;
-      background: var(--ink);
-      color: #fff;
-      text-decoration: none;
-      padding: 0.7rem 1rem;
-      border-radius: 8px;
-      font-weight: 600;
-    }
-    .btn a:hover {
-      background: #333;
-    }
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-    }
-  </style>
+  <title>silvilu — Ropa de bebé</title>
+  <meta name="description" content="silvilu: moda infantil clásica. Descubre nuestra selección de ropa de bebé con tejidos suaves y atención directa." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="topbar">Selección especial · Ropa, relojes y complementos</div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <h1>silual</h1>
-    <p>Estilo diario, piezas seleccionadas y atención directa. Descubre las novedades de temporada.</p>
-    <a class="hero-btn" href="#catalogo">Ver catálogo</a>
+  <!-- ============ CABECERA ============ -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="silvilu, ir al inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">silvilu</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-current">Inicio</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre nosotros</a></li>
+          <li><a href="#productos" class="nav-link">Productos</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <svg class="icon icon-menu" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+        <svg class="icon icon-close" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="menu-movil" aria-label="Navegación móvil" hidden>
+      <ul class="nav-list">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre nosotros</a></li>
+        <li><a href="#productos" class="nav-link">Productos</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="catalogo">
-    <div class="catalog-head">
-      <h2>Catálogo destacado</h2>
-      <div class="filters">
-        <button class="filter-btn active" data-filter="todos">Todos</button>
-        <button class="filter-btn" data-filter="ropa">Ropa</button>
-        <button class="filter-btn" data-filter="relojes">Relojes</button>
-        <button class="filter-btn" data-filter="complementos">Complementos</button>
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Ropa de bebé · moda infantil clásica</p>
+        <h1 class="hero-title" id="hero-titulo">silvilu, bebés y mamás</h1>
+        <p class="hero-text">Tejidos suaves, cortes cuidados y una selección pensada para el día a día. Descubre nuestra colección.</p>
+        <a class="btn btn-primary" href="#productos">Ver productos</a>
       </div>
-    </div>
+    </section>
 
-    <div class="grid">
-      <article class="card" data-cat="ropa">
-        <div class="img-wrap">
-          <span class="badge">Nuevo</span>
-          <img src="https://via.placeholder.com/500x400?text=Ropa" alt="Prenda de temporada" />
+    <!-- ============ NOVEDADES ============ -->
+    <section class="section" id="productos" aria-labelledby="novedades-titulo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Selección</p>
+            <h2 class="section-title" id="novedades-titulo">Novedades</h2>
+          </div>
+          <a class="btn btn-secondary" href="#productos">Ver todo</a>
         </div>
-        <div class="card-body">
-          <span class="category">Ropa</span>
-          <h3>Chaqueta de temporada</h3>
-          <p class="desc">Corte cómodo y tejido resistente para el día a día.</p>
-          <div class="price">49,95 €</div>
-        </div>
-      </article>
 
-      <article class="card" data-cat="relojes">
-        <div class="img-wrap">
-          <img src="https://via.placeholder.com/500x400?text=Relojes" alt="Reloj clásico" />
+        <div class="gallery gallery-3">
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 1"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 1</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 2"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 2</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 3"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 3</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
         </div>
-        <div class="card-body">
-          <span class="category">Relojes</span>
-          <h3>Reloj acero clásico</h3>
-          <p class="desc">Diseño atemporal con esfera limpia y cierre seguro.</p>
-          <div class="price">79,00 €</div>
-        </div>
-      </article>
+      </div>
+    </section>
 
-      <article class="card" data-cat="complementos">
-        <div class="img-wrap">
-          <img src="https://via.placeholder.com/500x400?text=Complementos" alt="Complemento" />
+    <!-- ============ NUEVA COLECCIÓN ============ -->
+    <section class="section section-soft" id="sobre" aria-labelledby="coleccion-titulo">
+      <div class="container">
+        <div class="split">
+          <div class="split-media">
+            <div class="ph ph-large" role="img" aria-label="Imagen de la nueva colección"><span class="ph-label">Imagen</span></div>
+          </div>
+          <div class="split-body">
+            <p class="section-eyebrow">La colección</p>
+            <h2 class="section-title" id="coleccion-titulo">Nueva colección</h2>
+            <p class="section-text">Piezas clásicas y atemporales para los más pequeños. Texto de ejemplo que describe la colección, sus tejidos y su cuidado.</p>
+            <a class="btn btn-primary" href="#sobre">Conócenos</a>
+          </div>
         </div>
-        <div class="card-body">
-          <span class="category">Complementos</span>
-          <h3>Bolso / Accesorio</h3>
-          <p class="desc">Acabado cuidando el detalle para completar cualquier look.</p>
-          <div class="price">34,50 €</div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFICIOS ============ -->
+    <section class="section" aria-label="Beneficios">
+      <div class="container">
+        <div class="features features-3">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 19a1.5 1.5 0 1 0 0 .01M17 19a1.5 1.5 0 1 0 0 .01" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="feature-title">Envíos</h3>
+            <p class="feature-text">Texto de ejemplo sobre tiempos y condiciones de envío.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3s6 5 6 10a6 6 0 0 1-12 0c0-5 6-10 6-10z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/><circle cx="12" cy="13" r="2.2" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+            </span>
+            <h3 class="feature-title">Tejidos</h3>
+            <p class="feature-text">Texto de ejemplo sobre la suavidad y calidad de los tejidos.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 20s-7-4.3-9-8.5C1.6 8 3.5 5 6.5 5c2 0 3.3 1.2 4.5 2.7C12.2 6.2 13.5 5 15.5 5c3 0 4.9 3 3.5 6.5C17 15.7 12 20 12 20z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="feature-title">Estilo</h3>
+            <p class="feature-text">Texto de ejemplo sobre el estilo clásico de la marca.</p>
+          </div>
         </div>
-      </article>
-    </div>
+      </div>
+    </section>
+
+    <!-- ============ EDITORIAL ============ -->
+    <section class="section section-accent" aria-labelledby="editorial-titulo">
+      <div class="container editorial">
+        <h2 class="editorial-title" id="editorial-titulo">Ideas para el día a día</h2>
+        <p class="editorial-text">Texto de ejemplo con ideas y consejos para vestir a los más pequeños en cada ocasión.</p>
+        <a class="btn btn-light" href="#productos">Ver productos</a>
+      </div>
+    </section>
+
+    <!-- ============ FAVORITOS ============ -->
+    <section class="section" aria-labelledby="favoritos-titulo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Los más queridos</p>
+            <h2 class="section-title" id="favoritos-titulo">Favoritos</h2>
+          </div>
+        </div>
+
+        <div class="gallery gallery-3">
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 4"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 4</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 5"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 5</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 6"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 6</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 7"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 7</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 8"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 8</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+          <figure class="tile">
+            <div class="ph" role="img" aria-label="Imagen de producto de ejemplo 9"><span class="ph-label">Imagen</span></div>
+            <figcaption class="tile-caption">
+              <span class="tile-cat">Ropa</span>
+              <span class="tile-name">Producto de ejemplo 9</span>
+              <span class="tile-price">00,00 €</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIOS ============ -->
+    <section class="section section-soft" aria-labelledby="testimonios-titulo">
+      <div class="container">
+        <p class="section-eyebrow section-eyebrow-center">Lo que dicen de nosotros</p>
+        <h2 class="section-title section-title-center" id="testimonios-titulo">Opiniones</h2>
+
+        <div class="testimonials">
+          <article class="testimonial">
+            <div class="stars" role="img" aria-label="Valoración: 5 de 5">
+              <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+            </div>
+            <p class="testimonial-quote">“Texto de ejemplo de una opinión de cliente. Lorem ipsum dolor sit amet, consectetur adipiscing elit.”</p>
+            <div class="testimonial-author">
+              <span class="avatar" aria-hidden="true">C</span>
+              <span class="author-name">Cliente 1</span>
+            </div>
+          </article>
+          <article class="testimonial">
+            <div class="stars" role="img" aria-label="Valoración: 5 de 5">
+              <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+            </div>
+            <p class="testimonial-quote">“Texto de ejemplo de una opinión de cliente. Sed do eiusmod tempor incididunt ut labore et dolore.”</p>
+            <div class="testimonial-author">
+              <span class="avatar" aria-hidden="true">C</span>
+              <span class="author-name">Cliente 2</span>
+            </div>
+          </article>
+          <article class="testimonial">
+            <div class="stars" role="img" aria-label="Valoración: 5 de 5">
+              <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+            </div>
+            <p class="testimonial-quote">“Texto de ejemplo de una opinión de cliente. Ut enim ad minim veniam, quis nostrud exercitation.”</p>
+            <div class="testimonial-author">
+              <span class="avatar" aria-hidden="true">C</span>
+              <span class="author-name">Cliente 3</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container contact">
+        <div class="contact-intro">
+          <p class="section-eyebrow">Escríbenos</p>
+          <h2 class="section-title" id="contacto-titulo">Hablamos</h2>
+          <p class="section-text">¿Tienes dudas sobre tallas, tejidos o pedidos? Déjanos un mensaje y te responderemos.</p>
+        </div>
+
+        <form class="contact-form" id="form-contacto" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Correo electrónico</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="asunto">Asunto</label>
+            <input id="asunto" name="asunto" type="text" />
+          </div>
+          <div class="form-field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section section-soft" aria-label="Servicios">
+      <div class="container">
+        <div class="services">
+          <div class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 19a1.5 1.5 0 1 0 0 .01M17 19a1.5 1.5 0 1 0 0 .01" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3 class="service-title">Envío</h3>
+              <p class="service-text">Texto de ejemplo sobre envíos.</p>
+            </div>
+          </div>
+          <div class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><rect x="4" y="5" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M4 10h16" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <div>
+              <h3 class="service-title">Pago seguro</h3>
+              <p class="service-text">Texto de ejemplo sobre pagos.</p>
+            </div>
+          </div>
+          <div class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 8h11a3 3 0 0 1 0 6H8l-4 4V8z" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3 class="service-title">Cambios y devoluciones</h3>
+              <p class="service-text">Texto de ejemplo sobre devoluciones.</p>
+            </div>
+          </div>
+          <div class="service">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 6h16v12H4zM4 10h16" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="12" cy="15" r="1.2" fill="currentColor"/></svg>
+            </span>
+            <div>
+              <h3 class="service-title">Atención al cliente</h3>
+              <p class="service-text">Texto de ejemplo sobre atención.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    Tienda Moda · Todos los derechos reservados
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <p class="footer-copy">© <span id="anio"></span> silvilu. Todos los derechos reservados.</p>
+      </div>
+      <div class="footer-col"></div>
+      <div class="footer-col footer-legal">
+        <nav aria-label="Navegación del pie">
+          <ul class="footer-nav">
+            <li><a href="#">Política de privacidad</a></li>
+            <li><a href="#">Política de cookies</a></li>
+            <li><a href="#">Aviso legal</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div class="ph ph-seal" role="img" aria-label="Sello de la agencia"><span class="ph-label">Logo</span></div>
+    </div>
   </footer>
 
-  <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.card');
-    buttons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        cards.forEach(card => {
-          const show = filter === 'todos' || card.dataset.cat === filter;
-          card.style.display = show ? 'flex' : 'none';
-        });
-      });
-    });
-  </script>
+  <script src="main.js"></script>
 </body>
 </html>
