@@ -469,6 +469,8 @@ ul { list-style: none; }
 .social-icon--whatsapp { background: #25D366; }
 .social-icon--facebook { background: #1877F2; }
 .social-icon--tiktok { background: #111827; }
+.social-icon--youtube { background: #F3F7FB; }
+button.social-btn { font-family: inherit; cursor: pointer; }
 .contact-form {
   display: flex;
   flex-direction: column;
