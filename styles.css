@@ -363,6 +363,7 @@ section[id] { scroll-margin-top: calc(var(--header-height) + 16px); }
   object-fit: cover;
   box-shadow: 0 3px 10px rgba(60, 24, 43, 0.22);
   transition: transform var(--motion-base) var(--motion-ease);
+  animation: logoPulse 3.2s ease-in-out infinite;
 }
 .brand:hover .brand-logo { transform: scale(1.05); }
 .brand-name { white-space: nowrap; }
@@ -1161,6 +1162,20 @@ button.social-btn { font-family: inherit; cursor: pointer; }
   from { opacity: 0; translate: 0 24px; }
   to { opacity: 1; translate: 0 0; }
 }
+@keyframes logoPulse {
+  0%, 100% {
+    scale: 1;
+    box-shadow: 0 3px 10px rgba(60, 24, 43, 0.22), 0 0 0 0 rgba(216, 130, 168, 0.42), 0 0 0 0 rgba(139, 123, 255, 0.18);
+  }
+  40% {
+    scale: 1.03;
+    box-shadow: 0 4px 11px rgba(60, 24, 43, 0.25), 0 0 0 4px rgba(216, 130, 168, 0.16), 0 0 12px 2px rgba(139, 123, 255, 0.2);
+  }
+  100% {
+    scale: 1;
+    box-shadow: 0 3px 10px rgba(60, 24, 43, 0.22), 0 0 0 8px rgba(216, 130, 168, 0), 0 0 0 8px rgba(139, 123, 255, 0);
+  }
+}
 
 /* aparición suave al hacer scroll (progressive enhancement) */
 @supports (animation-timeline: view()) {
@@ -1187,4 +1202,5 @@ button.social-btn { font-family: inherit; cursor: pointer; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
+  .brand-logo { animation: none; }
 }
