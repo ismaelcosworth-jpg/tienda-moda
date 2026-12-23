@@ -19,6 +19,16 @@
   --color-danger: #b04545;
   --color-success: #2f7156;
 
+  /* rosa 3D del título principal */
+  --color-rose-light: #D882A8;
+  --color-rose: #A02E5E;
+  --color-rose-deep: #7A1F45;
+  --color-rose-darker: #5E1534;
+  --color-rose-darkest: #47102A;
+  --color-rose-rim: rgba(255, 255, 255, 0.55);
+  --color-rose-glow: rgba(71, 16, 42, 0.28);
+  --color-rose-shadow: rgba(60, 10, 32, 0.3);
+
   /* font */
   --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --font-display: Georgia, "Times New Roman", serif;
@@ -249,6 +259,24 @@ ul { list-style: none; }
   font-size: clamp(var(--text-xl), 6vw, 56px);
   line-height: 1.1;
   margin-bottom: var(--space-4);
+  color: var(--color-rose-deep);
+  text-shadow:
+    0 -1px 0 var(--color-rose-rim),
+    0 1px 0 var(--color-rose-deep),
+    0 2px 0 var(--color-rose-darker),
+    0 3px 0 var(--color-rose-darker),
+    0 4px 0 var(--color-rose-darkest),
+    0 5px 0 var(--color-rose-darkest),
+    0 8px 6px var(--color-rose-shadow),
+    0 14px 18px var(--color-rose-glow);
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .hero-title {
+    background-image: linear-gradient(180deg, var(--color-rose-light) 0%, var(--color-rose) 45%, var(--color-rose-deep) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
 }
 .hero-text {
   color: var(--color-text-muted);
